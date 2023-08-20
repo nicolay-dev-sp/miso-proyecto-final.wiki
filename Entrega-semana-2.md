@@ -12,7 +12,9 @@
 [Documento de Estrategia de Prueba]()
 
 ## Visión de Arquitectura
-[Documento de Visión de Arquitectura]()
+[Documento de Visión de Arquitectura](
+[Estrategia de Pruebas.pdf](https://github.com/nicolay-dev-sp/miso-proyecto-final/files/12389105/Estrategia.de.Pruebas.pdf)
+)
 
 ## Tablero de seguimiento proyecto 1 
 [Tablero del proyecto](https://github.com/users/nicolay-dev-sp/projects/3/views/1)
