@@ -9,12 +9,12 @@
 [Link backlog de arquitectura](https://misoproyecto1.atlassian.net/jira/software/projects/MISOPJ1/boards/1/backlog?epics=visible)
 
 ## Estrategia de prueba
-[Documento de Estrategia de Prueba]()
+[Documento de Estrategia de Prueba]
+[Estrategia de Pruebas.pdf](https://github.com/nicolay-dev-sp/miso-proyecto-final/files/12389108/Estrategia.de.Pruebas.pdf)
+
 
 ## Visión de Arquitectura
-[Documento de Visión de Arquitectura](
-[Estrategia de Pruebas.pdf](https://github.com/nicolay-dev-sp/miso-proyecto-final/files/12389105/Estrategia.de.Pruebas.pdf)
-)
+[Documento de Visión de Arquitectura]()
 
 ## Tablero de seguimiento proyecto 1 
 [Tablero del proyecto](https://github.com/users/nicolay-dev-sp/projects/3/views/1)
