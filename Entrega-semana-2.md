@@ -1,7 +1,9 @@
 # Entrega Semana 2
 
 ## Documento de Alcance 
-[Documento EDT del proyecto]()
+[Documento EDT del proyecto (arbol)](https://uniandes-my.sharepoint.com/:b:/g/personal/y_joyag_uniandes_edu_co/EdbM-hNne9tOooyXSlQB93oBt3oF5tICtzLp_-3eaTL-dA?e=MBdIcQ)
+
+[Documento EDT del proyecto (tabular)](https://uniandes-my.sharepoint.com/:b:/g/personal/y_joyag_uniandes_edu_co/EQx7TzypyhdJgUWerwDRgekBr_7KZ4Zd9iBW6Q4t61PcFQ?e=4eLpwL)
 
 ## Hoja de trabajo Arquitectura
 [Documento de hoja de trabajo de arquitectura](https://uniandes-my.sharepoint.com/:b:/g/personal/y_joyag_uniandes_edu_co/EUrhozFDRS1HuR7GsmddGsAB23tLQ6g6Owm9roZeCfDqjw?e=ERUodh)
