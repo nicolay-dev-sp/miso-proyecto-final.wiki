@@ -5,6 +5,7 @@
 
 ## Hoja de trabajo Arquitectura
 [Documento de hoja de trabajo de arquitectura]()
+
 [Link backlog de arquitectura]()
 
 ## Estrategia de prueba
