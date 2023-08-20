@@ -6,7 +6,7 @@
 ## Hoja de trabajo Arquitectura
 [Documento de hoja de trabajo de arquitectura]()
 
-[Link backlog de arquitectura]()
+[Link backlog de arquitectura](https://misoproyecto1.atlassian.net/jira/software/projects/MISOPJ1/boards/1/backlog?epics=visible)
 
 ## Estrategia de prueba
 [Documento de Estrategia de Prueba]()
