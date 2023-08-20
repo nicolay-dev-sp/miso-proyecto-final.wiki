@@ -4,7 +4,7 @@
 [Documento EDT del proyecto]()
 
 ## Hoja de trabajo Arquitectura
-[Documento de hoja de trabajo de arquitectura]()
+[Documento de hoja de trabajo de arquitectura](https://uniandes-my.sharepoint.com/:b:/g/personal/y_joyag_uniandes_edu_co/EUrhozFDRS1HuR7GsmddGsAB23tLQ6g6Owm9roZeCfDqjw?e=ERUodh)
 
 [Link backlog de arquitectura](https://misoproyecto1.atlassian.net/jira/software/projects/MISOPJ1/boards/1/backlog?epics=visible)
 
