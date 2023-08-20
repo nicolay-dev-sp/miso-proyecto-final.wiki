@@ -14,7 +14,7 @@
 [Documento de Visión de Arquitectura]()
 
 ## Tablero de seguimiento proyecto 1 
-[Tablero del proyecto]()
+[Tablero del proyecto](https://github.com/users/nicolay-dev-sp/projects/3/views/1)
 
 ## Video entrega showcase semana 2
 [Link del video showcase semana 2]()
