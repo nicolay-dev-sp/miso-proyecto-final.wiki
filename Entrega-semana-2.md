@@ -9,9 +9,7 @@
 [Link backlog de arquitectura](https://misoproyecto1.atlassian.net/jira/software/projects/MISOPJ1/boards/1/backlog?epics=visible)
 
 ## Estrategia de prueba
-[Documento de Estrategia de Prueba]
-[Estrategia de Pruebas.pdf](https://github.com/nicolay-dev-sp/miso-proyecto-final/files/12389108/Estrategia.de.Pruebas.pdf)
-
+[Documento de Estrategia de Pruebas.pdf](https://github.com/nicolay-dev-sp/miso-proyecto-final/files/12389108/Estrategia.de.Pruebas.pdf)
 
 ## Visión de Arquitectura
 [Documento de Visión de Arquitectura]()
