@@ -12,7 +12,7 @@
 [Documento de Estrategia de Pruebas.pdf](https://github.com/nicolay-dev-sp/miso-proyecto-final/files/12389108/Estrategia.de.Pruebas.pdf)
 
 ## Visión de Arquitectura
-[Documento de Visión de Arquitectura]()
+[Documento de Visión de Arquitectura](https://uniandes-my.sharepoint.com/:b:/r/personal/y_joyag_uniandes_edu_co/Documents/Maestria/Proyecto%20I/Semana%202/Arquitectura/vision_arquitectura.pdf?csf=1&web=1&e=FSFYEN)
 
 ## Tablero de seguimiento proyecto 1 
 [Tablero del proyecto](https://github.com/users/nicolay-dev-sp/projects/3/views/1)
