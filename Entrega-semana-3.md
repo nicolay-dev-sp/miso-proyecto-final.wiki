@@ -12,7 +12,7 @@
 [Documento de estrategia de prueba](https://uniandes-my.sharepoint.com/:b:/g/personal/y_joyag_uniandes_edu_co/ESIUpgQ90WJJgvSSSeoJi68BX9YQHvPFfWzTVyKMwGN-2A?e=EoYgQk)
 
 ## Definición de framework 
-[Frameworks a utilizar](https://uniandes-my.sharepoint.com/:b:/g/personal/y_joyag_uniandes_edu_co/EYQZXSZNYdJAs4fy3I1Z5QcBEC9c-2UHMmqt-jx-I5tMmg?e=eQIlvN)
+[Frameworks a utilizar](https://uniandes-my.sharepoint.com/:b:/g/personal/y_joyag_uniandes_edu_co/ESBfGxWH2LRLtM7ODLUgvdUBnDuUQ4NfgQ7QzCXeFBbMNw?e=KQgRAz)
 
 
 ## Tablero de seguimiento proyecto 1 
