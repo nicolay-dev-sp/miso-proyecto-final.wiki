@@ -4,15 +4,15 @@
 [Hoja de trabajo Escenario de Calidad](https://uniandes-my.sharepoint.com/:b:/g/personal/y_joyag_uniandes_edu_co/EXV_CPeK90FCiEr88ONmWcoBq3vzQt-KAkihat1KUptZvQ?e=xTaSSj)
 
 ## Documento con historias de usuario 
-(Calculo de la velocidad del equipo)[https://uniandes-my.sharepoint.com/:x:/g/personal/y_joyag_uniandes_edu_co/EcMafnQ1xgFLu5PvuYAvBSoBi9SCKq3ut3neO9KRBHqVrA?e=WywKhb]
+[Calculo de la velocidad del equipo](https://uniandes-my.sharepoint.com/:x:/g/personal/y_joyag_uniandes_edu_co/EcMafnQ1xgFLu5PvuYAvBSoBi9SCKq3ut3neO9KRBHqVrA?e=WywKhb)
 
-(Backlog en Jira con priorización y tareas por sprint)[https://misoproyecto1.atlassian.net/jira/software/projects/MISOPJ1/boards/1/backlog]
+[Backlog en Jira con priorización y tareas por sprint](https://misoproyecto1.atlassian.net/jira/software/projects/MISOPJ1/boards/1/backlog)
 
 ## Estrategia de pruebas
-(Documento de estrategia de prueba)[https://uniandes-my.sharepoint.com/:b:/g/personal/y_joyag_uniandes_edu_co/ESIUpgQ90WJJgvSSSeoJi68BX9YQHvPFfWzTVyKMwGN-2A?e=EoYgQk]
+[Documento de estrategia de prueba](https://uniandes-my.sharepoint.com/:b:/g/personal/y_joyag_uniandes_edu_co/ESIUpgQ90WJJgvSSSeoJi68BX9YQHvPFfWzTVyKMwGN-2A?e=EoYgQk)
 
 ## Definición de framework 
-(Frameworks a utilizar)[https://uniandes-my.sharepoint.com/:b:/g/personal/y_joyag_uniandes_edu_co/EYQZXSZNYdJAs4fy3I1Z5QcBEC9c-2UHMmqt-jx-I5tMmg?e=eQIlvN]
+[Frameworks a utilizar](https://uniandes-my.sharepoint.com/:b:/g/personal/y_joyag_uniandes_edu_co/EYQZXSZNYdJAs4fy3I1Z5QcBEC9c-2UHMmqt-jx-I5tMmg?e=eQIlvN)
 
 
 ## Tablero de seguimiento proyecto 1 
