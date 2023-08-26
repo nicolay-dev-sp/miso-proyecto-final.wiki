@@ -2,6 +2,7 @@
 * [Documentación Semana 2](Entrega-semana-2)
 
 #### Semana 3
+* [Documentación Semana 3](Entrega-semana-2)
 
 #### Semana 4
 
