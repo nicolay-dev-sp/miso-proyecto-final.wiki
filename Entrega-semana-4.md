@@ -14,4 +14,4 @@
 [Tablero del proyecto](https://github.com/users/nicolay-dev-sp/projects/3/views/1)
 
 ## Video entrega showcase semana 4
-[Link del video showcase semana 4](https://uniandes-my.sharepoint.com/:v:/g/personal/y_joyag_uniandes_edu_co/EfYUAJDYAAJIpfQBac1M0OUBSyB-6M_7x4wPsmFZIbSbvA?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0RpcmVjdCJ9fQ&e=eHV79s)
+[Link del video showcase semana 4](https://uniandes-my.sharepoint.com/:v:/r/personal/y_joyag_uniandes_edu_co/Documents/Maestria/Proyecto%20I/Semana%204/Video%20Semana%204.mp4?csf=1&web=1&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0RpcmVjdCJ9fQ&e=rgB0nZ)
